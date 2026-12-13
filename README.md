@@ -17,6 +17,6 @@ Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the grader exp
 
 ## What it does
 
-- Writes one line of 159 characters in the fridge light's voice: half a birthday cake, a mumbled excuse, the dog blamed at breakfast, and a last clause that turns the blame.
+- Writes one line of 143 characters in the fridge light's voice: cold lasagna eaten by hand, a mumbled excuse, a son blamed at breakfast, and a last clause that turns the blame.
 - Checks the gate before writing: not blank, 1-160 characters, one line.
 - No input, no network, no randomness: every run writes the same bytes.

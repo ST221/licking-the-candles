@@ -5,14 +5,16 @@ No input, no network: the same line every run.
 """
 import os
 
-# v2: v1 only sounded like the light at its very end, its dog blame was the
-# default pick, and "I'm the only one who knows" turned nothing. Here the light
-# speaks from the first word, the excuse has its own bad logic, and the last
-# clause flips the blame: the dog was in on it.
+# v3: v2 (half a birthday cake, the dog licking the candles) placed 2220 of
+# 6196 in round 1. Its excuse read as sad rather than mumbled, the dog is the
+# field's default suspect, and the turn needed a second read. Here the light
+# has watched this "every night", the excuse is the classic one heard mid-bite,
+# and the blame lands on a son who no longer lives here: the last four words
+# turn it at once.
 LINE = (
-    "I stay lit while he eats half a birthday cake from the box: "
-    "'it's nobody's birthday anymore'; at breakfast he blames the dog, "
-    "who was here licking the candles."
+    "Every night I watch him eat cold lasagna with his hands, "
+    "'just evening out the edges'; at breakfast he blames his son, "
+    "who moved out in August."
 )
 
 
